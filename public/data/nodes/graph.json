@@ -23,6 +23,12 @@
     },
   
     {
+      "id": "medium",
+      "title": "Medium",
+      "subtitle": "Articles"
+    },
+  
+    {
       "id": "project",
       "title": "Projects",
       "subtitle": "Personal Projects"

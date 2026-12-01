@@ -8,6 +8,8 @@
   </url><url>
     <loc>http://localhost:1313/nodes/moviedb/</loc>
   </url><url>
+    <loc>http://localhost:1313/nodes/medium/</loc>
+  </url><url>
     <loc>http://localhost:1313/nodes/project/</loc>
   </url><url>
     <loc>http://localhost:1313/nodes/person/</loc>
